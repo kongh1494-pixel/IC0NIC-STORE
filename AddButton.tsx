@@ -1,0 +1,2 @@
+ "use client";import {addCart} from "@/lib/cart";import {useState} from "react";
+export default function AddButton({p}:{p:any}){const [ok,setOk]=useState(false);return <><button className="btn" onClick={()=>{addCart({id:p.id,name:p.name,price:p.price,quantity:1});setOk(true)}}>أضف للسلة</button>{ok&&<span style={{marginRight:12}}>تمت الإضافة ✓</span>}</>}
